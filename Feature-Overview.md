@@ -29,7 +29,7 @@
 | RelationConnector | To do |||
 | RelationHighlight | To do |||
 | RelationTransparency | To do |||
-| Search | working | To do ||
+| Search | working |||
 | SourceCode | To do |||
 | Systeminfo | To do |||
 | VersionExplorer | To do |||
