@@ -3,33 +3,33 @@
 | ------- | ----- | -------- | -------- |
 | ActionController| working || uses work arounds for click events |
 | Application| working |||
-| CanvasManipulator | in progress || color/hide/transparency working |
+| CanvasManipulator | in progress | high | color/hide/transparency working |
 | Events | working |||
 | Model | working |||
 | DefaultLogger | To do |||
 | CanvasFilter | working |||
-| CanvasFlyTo | To do |||
-| CanvasGrid | To do |||
-| CanvasHover | To do |||
+| CanvasFlyTo | To do |high||
+| CanvasGrid | To do |low||
+| CanvasHover | To do |high||
 | CanvasMark | working |||
-| CanvasResetView | To do |||
-| CanvasSelect | working |||
+| CanvasResetView | To do |middle||
+| CanvasSelect | working | high ||
 | Configuration | To do |||
 | Email | To do |||
-| Experiment | To do |||
-| Filter | To do |||
+| Experiment | To do |middle ||
+| Filter | To do |high ||
 | InteractionLogger | To do |||
 | IssueExplorer | To do |||
 | Legend | To do |||
 | Menu | To do |||
 | PackageExplorer | working |||
-| PatternConnector | To do |||
-| PatternExplorer | To do |||
-| PatternTransparency | To do |||
-| RelationConnector | To do |||
-| RelationHighlight | To do |||
-| RelationTransparency | To do |||
+| PatternConnector | To do |low||
+| PatternExplorer | To do |low||
+| PatternTransparency | To do | low||
+| RelationConnector | To do |high||
+| RelationHighlight | To do |high||
+| RelationTransparency | To do |high||
 | Search | working |||
-| SourceCode | To do |||
-| Systeminfo | To do |||
-| VersionExplorer | To do |||
+| SourceCode | To do |middle||
+| Systeminfo | To do |middle||
+| VersionExplorer | To do |low||
