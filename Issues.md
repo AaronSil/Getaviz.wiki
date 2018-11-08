@@ -3,6 +3,7 @@
 - getCenterOfEntity not working
 - add/removeElement not working
 - setCenterOfRotation not working
+- resetColorOfEntity only knows an objects original color, which leads to problems when hoverController and markController are used together
 
 # AframeActionController
 - keyboard events not working
