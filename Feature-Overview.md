@@ -17,7 +17,7 @@
 | Configuration | To do |||
 | Email | To do |||
 | Experiment | To do |middle ||
-| Filter | To do |high ||
+| Filter | To do |middle ||
 | InteractionLogger | To do |||
 | IssueExplorer | To do | low||
 | Legend | To do |||
