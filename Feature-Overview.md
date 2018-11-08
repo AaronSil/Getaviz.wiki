@@ -1,7 +1,7 @@
 
 | Feature | State | Priority | Comments |
 | ------- | ----- | -------- | -------- |
-| ActionController| working || uses work arounds for click events |
+| ActionController| working || uses workarounds for click events |
 | Application| working |||
 | CanvasManipulator | in progress | high | color/hide/transparency working |
 | Events | working |||
@@ -10,7 +10,7 @@
 | CanvasFilter | working |||
 | CanvasFlyTo | To do |high||
 | CanvasGrid | To do |low||
-| CanvasHover | To do |high||
+| CanvasHover | working |high||
 | CanvasMark | working |||
 | CanvasResetView | To do |middle||
 | CanvasSelect | working | high ||
@@ -27,8 +27,8 @@
 | PatternExplorer | To do |low||
 | PatternTransparency | To do | low||
 | RelationConnector | To do |high||
-| RelationHighlight | To do |high||
-| RelationTransparency | To do |high||
+| RelationHighlight | in progress |high||
+| RelationTransparency | in progress |high||
 | Search | working |||
 | SourceCode | To do |middle||
 | Systeminfo | To do |middle||
