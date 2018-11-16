@@ -23,9 +23,9 @@
 | Legend | To do |||
 | Menu | To do |||
 | PackageExplorer | working |||
-| PatternConnector | To do |low||
-| PatternExplorer | To do |low||
-| PatternTransparency | To do | low||
+| PatternConnector | To do |irrelevant||
+| PatternExplorer | To do |irrelevant||
+| PatternTransparency | To do | irrelevant||
 | RelationConnector | To do |high||
 | RelationHighlight | in progress |high||
 | RelationTransparency | in progress |high||
