@@ -6,30 +6,30 @@
 | CanvasManipulator | in progress | high | color/hide/transparency working |
 | Events | working |||
 | Model | working |||
-| DefaultLogger | To do |||
+| DefaultLogger | working |||
 | CanvasFilter | working |||
-| CanvasFlyTo | To do |high||
-| CanvasGrid | To do |low||
-| CanvasHover | working |high||
+| CanvasFlyTo | To do | high ||
+| CanvasGrid | To do | low ||
+| CanvasHover | working | high ||
 | CanvasMark | working |||
-| CanvasResetView | To do |middle||
+| CanvasResetView | To do | middle||
 | CanvasSelect | working | high ||
-| Configuration | To do |||
-| Email | To do |||
-| Experiment | To do |middle ||
-| Filter | To do |middle ||
+| Configuration | working |||
+| Email | working |||
+| Experiment | working | middle ||
+| Filter | To do | middle ||
 | InteractionLogger | To do |||
 | IssueExplorer | To do | low||
-| Legend | To do |||
-| Menu | To do |||
+| Legend | seems to be working || legend has no content but loads properly |
+| Menu | working |||
 | PackageExplorer | working |||
 | PatternConnector | To do |irrelevant||
 | PatternExplorer | To do |irrelevant||
 | PatternTransparency | To do | irrelevant||
-| RelationConnector | To do |high||
-| RelationHighlight | in progress |high||
-| RelationTransparency | in progress |high||
+| RelationConnector | working | high ||
+| RelationHighlight | in progress | high ||
+| RelationTransparency | in progress | high ||
 | Search | working |||
-| SourceCode | To do |middle||
-| Systeminfo | To do |middle||
-| VersionExplorer | To do |low||
+| SourceCode | working | middle ||
+| Systeminfo | working | middle ||
+| VersionExplorer | To do?? |low||
