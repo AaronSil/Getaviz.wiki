@@ -2,7 +2,7 @@
 | Feature | State | Priority | Comments |
 | ------- | ----- | -------- | -------- |
 | ActionController| working || uses workarounds for click events |
-| Application| working |||
+| Application| working || might also be done without any 3d-framework specific code |
 | CanvasManipulator | in progress | high | color/hide/transparency working |
 | Events | working |||
 | Model | working |||
@@ -20,7 +20,7 @@
 | Filter | To do | middle ||
 | InteractionLogger | To do |||
 | IssueExplorer | To do | low||
-| Legend | seems to be working || legend has no content but loads properly |
+| Legend | working |||
 | Menu | working |||
 | PackageExplorer | working |||
 | PatternConnector | To do |irrelevant||
