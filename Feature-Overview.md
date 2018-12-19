@@ -27,9 +27,9 @@
 | PatternExplorer | To do |irrelevant||
 | PatternTransparency | To do | irrelevant||
 | RelationConnector | working | high ||
-| RelationHighlight | in progress | high ||
-| RelationTransparency | in progress | high ||
+| RelationHighlight | working | high ||
+| RelationTransparency | working | high ||
 | Search | working |||
 | SourceCode | working | middle ||
 | Systeminfo | working | middle ||
-| VersionExplorer | To do?? |low||
+| VersionExplorer | To do |irrelevant||
