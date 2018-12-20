@@ -2,6 +2,7 @@
 ## missing functions
 sourceStart-/targetEndAtParentBorder
 The functions
+
 `function calculatePositionFromParent(sourcePosition, targetPosition, sourceParent)`
 
 and
