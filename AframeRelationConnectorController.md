@@ -13,8 +13,8 @@ and
 `function calculateSquarePositionFromParent(sourcePosition, targetPosition, sourceParent)`
 
 haven't been looked into because the circle function doesn't seem to work properly and the square function only says  "// To implement..."
-***
-# sourceStart-/targetEndAt(Parent)Border
+
+## sourceStart-/targetEndAt(Parent)Border
 The intersections of the connectors at the surface of objects are calculated by the following function:
 
 `function calculateBorderPosition(sourcePosition, targetPosition, entity)`
