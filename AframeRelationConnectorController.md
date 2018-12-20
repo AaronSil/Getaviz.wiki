@@ -1,4 +1,7 @@
 # To be reviewed...
+## fixPositionZ changed to fixPositionY
+The original fixPositionZ parameter caused the z coordinate to be set true if itself was true leading to a 3D point (x, y, true) which makes no sense. For the city model I saw the purpose for this boolean in equating the height of related objects if it is true.
+
 ## missing functions
 sourceStart-/targetEndAtParentBorder
 The functions
