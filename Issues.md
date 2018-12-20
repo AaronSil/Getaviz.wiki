@@ -6,10 +6,7 @@ Source Map URL: aframe-v0.8.2.min.js.map
 
 # AframeCanvasManipulator
 - flyToEntity and resetView not working
-- getCenterOfEntity not working
-- add/removeElement not working
 - setCenterOfRotation not working
-- resetColorOfEntity only knows an objects original color, which leads to problems when hoverController and markController are used together
 
 # AframeActionController
 - keyboard events not working
