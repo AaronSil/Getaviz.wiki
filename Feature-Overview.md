@@ -19,7 +19,7 @@
 | Experiment | working | middle ||
 | Filter | To do | middle ||
 | InteractionLogger | To do |||
-| IssueExplorer | To do | low||
+| IssueExplorer | To do | irrelevant||
 | Legend | working |||
 | Menu | working |||
 | PackageExplorer | working |||
