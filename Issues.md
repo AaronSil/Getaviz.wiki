@@ -5,8 +5,7 @@ Source Map URL: aframe-v0.8.2.min.js.map
 - no problems with Linux, but seemingly causes Getaviz not to work on Windows.
 
 # AframeCanvasManipulator
-- flyToEntity and resetView not working
-- setCenterOfRotation not working
+- problems might occur when flyToEntity() is called by the flyToController
 
 # AframeActionController
 - keyboard events not working
