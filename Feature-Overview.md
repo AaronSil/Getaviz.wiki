@@ -3,16 +3,16 @@
 | ------- | ----- | -------- | -------- |
 | ActionController| working || uses workarounds for click events |
 | Application| working || might also be done without any 3d-framework specific code |
-| CanvasManipulator | in progress | high | color/hide/transparency working |
+| CanvasManipulator | working | high ||
 | Events | working |||
 | Model | working |||
 | DefaultLogger | working |||
 | CanvasFilter | working |||
-| CanvasFlyTo | To do | high ||
+| CanvasFlyTo | working | high ||
 | CanvasGrid | To do | low ||
 | CanvasHover | working | high ||
 | CanvasMark | working |||
-| CanvasResetView | To do | middle||
+| CanvasResetView | working | middle||
 | CanvasSelect | working | high ||
 | Configuration | working |||
 | Email | working |||
